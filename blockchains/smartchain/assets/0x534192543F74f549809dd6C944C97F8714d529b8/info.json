@@ -1,0 +1,11 @@
+{
+  "name": "XAVIA",
+  "symbol": "XAVIA",
+  "type": "BEP20",
+  "decimals": 18,
+  "description": "Official XAVIA Token - Decentralized AI & Web3 Infrastructure.",
+  "website": "https://xavia.network",
+  "explorer": "https://bscscan.com/token/0x534192543F74f549809dd6C944C97F8714d529b8",
+  "status": "active",
+  "id": "0x534192543F74f549809dd6C944C97F8714d529b8"
+}
